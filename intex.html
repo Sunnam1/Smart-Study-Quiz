@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Quiz - DSA & CS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Smart Study Quiz</h1>
+            <p>Paste your notes → Get relevant questions</p>
+        </header>
+
+        <!-- Material Input Section -->
+        <section id="material-section" class="active">
+            <div class="input-group">
+                <label for="material-input">Paste your study material/notes:</label>
+                <textarea id="material-input" placeholder="Paste DSA notes, OS concepts, DBMS topics, Python code... (e.g., 'linked list, stack, binary search, ACID properties')"></textarea>
+                <div id="keywords-display"></div>
+            </div>
+            <button id="start-quiz" class="btn-primary">Start Quiz →</button>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz-section" class="hidden">
+            <div class="quiz-header">
+                <div class="progress-bar">
+                    <div id="progress-fill"></div>
+                </div>
+                <div class="quiz-stats">
+                    <span id="question-counter">1/10</span>
+                    <span id="score">Score: 0</span>
+                    <span id="timer">30s</span>
+                </div>
+            </div>
+            
+            <div id="question-container">
+                <h2 id="question-text"></h2>
+                <div id="options-container"></div>
+                <button id="next-btn" class="btn-secondary hidden">Next Question</button>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section id="results-section" class="hidden">
+            <div class="results-content">
+                <h2 id="final-score"></h2>
+                <p id="results-message"></p>
+                <div id="matched-keywords"></div>
+                <button id="restart-btn" class="btn-primary">Practice Again</button>
+                <button id="save-score" class="btn-secondary">Save High Score</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
